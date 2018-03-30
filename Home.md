@@ -18,4 +18,4 @@ This side-navigation menu can also be collapsed for wider content.
 
 ![ePub content with sidebar navigation on right, collapsed](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/content_player/imgs/sidebar-collapsed.png)
 
-Various pieces of ePub metadata are used to construct the elements of the content player. A more detailed description of these can be found in [this wiki page](#).
+Various pieces of ePub metadata are used to construct the elements of the content player. A more detailed description of these can be found in [this wiki page](https://github.com/CLIxIndia-Dev/content_player/wiki/Rendering-ePub-Metadata).
